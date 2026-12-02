@@ -38,3 +38,37 @@ for ost in ostukorv:
     print(f"{ost[0]} - {ost[1]} tk - {ost[2]} € - {ost[3]} €")
 
 print(f"Kokku: {kokku} €")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ül 3 
+from random import *
+
+
+nädalapäevad = ["Esmaspäev", "Teisipäev", "Kolmapäev", "Neljapäev", "Reede", "Lauapäev", "Pühapäev"]
+
+while True:
+    päev = input("Sisesta nädalapäev number (1-7): ")
+    if päev.isdigit():
+        päev = int(päev)
+        if 1 <= päev <= 7:
+            print("Nädalapäev:", nädalapäevad[päev - 1])
+            break
+        else:
+           print("vale number")
+    else:
+        print("Vale Sisend")
