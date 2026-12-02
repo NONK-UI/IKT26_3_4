@@ -72,3 +72,25 @@ while True:
            print("vale number")
     else:
         print("Vale Sisend")
+
+
+ül4 
+
+
+
+arvud = []
+for i in range(5):
+    while True:
+        arv = input(f"sisesta {i+1}. arv: ")
+        try: 
+            arv = float(arv)
+            arvud.append(arv)
+            break 
+        except ValueError:
+            print("Vale sisend")
+    print("sisesta arvud:", arvud)
+    print("Tagurpidi:", arvud[::-1])
+    print("Kasvavalt:", sorted(arvud))
+    print("Kaha
+
+    ül5
