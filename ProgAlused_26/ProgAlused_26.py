@@ -94,3 +94,21 @@ for i in range(5):
     print("Kaha
 
     ül5
+
+          import random
+
+arvud = []
+paarus = []
+paaritu = []
+
+for i in range(10):
+    arvud.append(random.randint(1, 100))
+
+for arv in arvud:
+    if arv % 2 == 0:
+        paarus.append(arv)
+    else:
+        paaritu.append(arv)
+print("Paarisarvud:", paarus, "Pikkus:", len(paarus))
+print("Paaritud arvud:", paaritu, "Pikkus:", len(paaritu))
+
